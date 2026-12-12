@@ -31,4 +31,5 @@ Before this I spent six months at the **Bank of Botswana**, validating the data 
 
 ### Reach me
 
-📫 your.oleyakgomotso@gmail.com · 💼 linkedin.com/in/www.linkedin.com/in/agape-kgomotso-91122132b
+📫 your.oleyakgomotso@gmail.com · 
+💼 linkedin.com/in/www.linkedin.com/in/agape-kgomotso-91122132b
